@@ -1,0 +1,52 @@
+test_accurate_bad_claim_still_fail (test_audit.AuditTest.test_accurate_bad_claim_still_fail) ... ok
+test_aggregate_fail (test_audit.AuditTest.test_aggregate_fail) ... ok
+test_aggregate_review (test_audit.AuditTest.test_aggregate_review) ... ok
+test_bad_gray_encoding (test_audit.AuditTest.test_bad_gray_encoding) ... ok
+test_bad_id (test_audit.AuditTest.test_bad_id) ... ok
+test_bad_utf8 (test_audit.AuditTest.test_bad_utf8) ... ok
+test_binary_type (test_audit.AuditTest.test_binary_type) ... ok
+test_case_bound (test_audit.AuditTest.test_case_bound) ... ok
+test_change_midread (test_audit.AuditTest.test_change_midread) ... ok
+test_change_preopen (test_audit.AuditTest.test_change_preopen) ... ok
+test_claim_bool_invalid (test_audit.AuditTest.test_claim_bool_invalid) ... ok
+test_claim_count_bound (test_audit.AuditTest.test_claim_count_bound) ... ok
+test_claim_null (test_audit.AuditTest.test_claim_null) ... ok
+test_contradiction (test_audit.AuditTest.test_contradiction) ... ok
+test_deep_json (test_audit.AuditTest.test_deep_json) ... ok
+test_direction_invalid (test_audit.AuditTest.test_direction_invalid) ... ok
+test_down_wrap (test_audit.AuditTest.test_down_wrap) ... ok
+test_duplicate_id (test_audit.AuditTest.test_duplicate_id) ... ok
+test_duplicate_json_key (test_audit.AuditTest.test_duplicate_json_key) ... ok
+test_duplicate_step_evidence_fail (test_audit.AuditTest.test_duplicate_step_evidence_fail) ... ok
+test_empty_cases_invalid (test_audit.AuditTest.test_empty_cases_invalid) ... ok
+test_empty_trace_review (test_audit.AuditTest.test_empty_trace_review) ... ok
+test_extra_row_field (test_audit.AuditTest.test_extra_row_field) ... ok
+test_full_gray_cycle (test_audit.AuditTest.test_full_gray_cycle) ... ok
+test_gap_no_inference (test_audit.AuditTest.test_gap_no_inference) ... ok
+test_hamming_failure (test_audit.AuditTest.test_hamming_failure) ... ok
+test_integer_bound (test_audit.AuditTest.test_integer_bound) ... ok
+test_large_width_wrap (test_audit.AuditTest.test_large_width_wrap) ... ok
+test_missing_claim_review (test_audit.AuditTest.test_missing_claim_review) ... ok
+test_missing_row_field (test_audit.AuditTest.test_missing_row_field) ... ok
+test_nan_float (test_audit.AuditTest.test_nan_float) ... ok
+test_nonregular_file (test_audit.AuditTest.test_nonregular_file) ... ok
+test_out_of_range_binary (test_audit.AuditTest.test_out_of_range_binary) ... ok
+test_out_of_range_gray (test_audit.AuditTest.test_out_of_range_gray) ... ok
+test_oversize (test_audit.AuditTest.test_oversize) ... ok
+test_replaced_final_path (test_audit.AuditTest.test_replaced_final_path) ... ok
+test_row_bound (test_audit.AuditTest.test_row_bound) ... ok
+test_seeded_independent_oracle (test_audit.AuditTest.test_seeded_independent_oracle) ... ok
+test_single_trace_review (test_audit.AuditTest.test_single_trace_review) ... ok
+test_step_bound (test_audit.AuditTest.test_step_bound) ... ok
+test_step_type (test_audit.AuditTest.test_step_type) ... ok
+test_unknown_claim (test_audit.AuditTest.test_unknown_claim) ... ok
+test_up_wrap (test_audit.AuditTest.test_up_wrap) ... ok
+test_width_invalid (test_audit.AuditTest.test_width_invalid) ... ok
+test_width_one_cycle (test_audit.AuditTest.test_width_one_cycle) ... ok
+test_wrong_direction (test_audit.AuditTest.test_wrong_direction) ... ok
+test_wrong_version (test_audit.AuditTest.test_wrong_version) ... ok
+
+----------------------------------------------------------------------
+Ran 47 tests (elapsed time omitted)
+
+OK

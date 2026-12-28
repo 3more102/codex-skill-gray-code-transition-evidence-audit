@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "id": "p",
+      "width": 3,
+      "direction": "up",
+      "samples": [
+        {
+          "step": 10,
+          "binary": 7,
+          "gray": 4
+        },
+        {
+          "step": 11,
+          "binary": 0,
+          "gray": 0
+        },
+        {
+          "step": 12,
+          "binary": 1,
+          "gray": 1
+        }
+      ],
+      "claims": {
+        "samples": 3,
+        "transitions": 2,
+        "encoding_errors": 0,
+        "step_gaps": 0,
+        "counter_errors": 0,
+        "hamming_errors": 0,
+        "wraps": 1
+      }
+    }
+  ]
+}

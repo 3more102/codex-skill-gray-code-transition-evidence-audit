@@ -1,0 +1,12 @@
+{
+  "adjacent_pairs": 880,
+  "cases": 240,
+  "counts": {
+    "FAIL": 160,
+    "PASS": 40,
+    "REVIEW": 40
+  },
+  "oracle": "binary string adjacent-bit reflection and Hamming string comparison",
+  "repeat_identical": 240,
+  "rows": 1120
+}
